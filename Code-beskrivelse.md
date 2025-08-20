@@ -3,10 +3,10 @@ du kan finde Flowchart her:[Her](https://www.figma.com/board/JSI6xzTrqTzSMTxhCQD
 
 # Code beskrivelse
 
-## Hent data i localeStorage med den tilsendte navn
+## Hent data i localeStorage med det tilsendte navn
 ### Er der data?
 * Ja: Send data videre til evaluation
-* Nej: Lave en tom data sæt, gem det og send det videre til evaluation.
+* Nej: Lave en tomt data sæt, gem det og send det videre til evaluation.
 
 ## Evaluation data, kræver at modtage data
 * Data som kommer fra "Hent data" skal være mere en 0, for at vise gamle liste.
