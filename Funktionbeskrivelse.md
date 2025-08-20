@@ -3,13 +3,13 @@
 
 ToDo-appen hjælper brugere med at organisere deres opgaver i overskuelige lister. Den er målrettet brugere i alderen 15–40 år og fokuserer på enkelhed, tilgængelighed og effektivitet.
 ## Kernefunktioner
-*###  ToDo-lister
+###  ToDo-lister
 
 *     Opret liste: Brugeren kan oprette nye ToDo-lister med en valgfri titel.
 *     Slet liste: Brugeren kan slette eksisterende lister permanent.
 *     Vælg liste: Brugeren kan vælge en specifik liste for at se og redigere dens indhold.
 
-* ### Liste-items (opgaver)
+### Liste-items (opgaver)
 
 *     Tilføj item: Brugeren kan tilføje nye opgaver til den valgte liste.
 *     Slet item: Brugeren kan fjerne opgaver fra den valgte liste.
@@ -18,7 +18,7 @@ ToDo-appen hjælper brugere med at organisere deres opgaver i overskuelige liste
 ## Databehandling og lagring
 ### Local Storage
 
-   *  Appen gemmer alle data lokalt i browserens localStorage.
+*  Appen gemmer alle data lokalt i browserens localStorage.
 *     Data bevares mellem sessioner uden behov for login eller ekstern server.
 *     Brugeren har fuld kontrol over sine data på sin egen enhed.
 
